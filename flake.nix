@@ -9,13 +9,13 @@
     # url = "git+https://mirrors.tuna.tsinghua.edu.cn/git/nixpkgs.git?ref=nixos-unstable&shallow=1";
     # https://github.com/NixOS/nixpkgs
     # https://wiki.nixos.org/wiki/FAQ#Using_flakes
-    nixpkgs-2605 = {
-      url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-2611 = {
+      url = "github:NixOS/nixpkgs/nixos-26.11";
     };
     nixpkgs-unstable = {
       url = "github:NixOS/nixpkgs/nixos-unstable";
     };
-    nixpkgs-stable.follows = "nixpkgs-2605";
+    nixpkgs-stable.follows = "nixpkgs-2611";
     nixpkgs.follows = "nixpkgs-unstable";
 
     # Upstream inputs:
@@ -95,7 +95,7 @@
     # compatibility; retain upstream userborn and source-only flake-compat pins.
     system-manager = {
       url = "github:numtide/system-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs-2611";
     };
 
     # Upstream inputs:
