@@ -101,7 +101,7 @@ members = [
   "net-rx",
   "net-tx",
 ]
-fill = "surface_variant"
+fill = "surface_container"
 opacity = 0.80000001192092896
 padding = 6.0
 widget_spacing = 4
