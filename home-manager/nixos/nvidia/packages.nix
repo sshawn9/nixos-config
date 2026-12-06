@@ -2,6 +2,6 @@
 {
   my.packages.nvtop = {
     enable = lib.mkDefault false;
-    package = lib.mkDefault pkgs.unstable.nvtopPackages.full;
+    package = lib.mkDefault pkgs.unstable.nvtop;
   };
 }

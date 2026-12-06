@@ -10,7 +10,7 @@
   config = lib.mkIf config.features.nvidia.enable {
     package.nvtop = {
       enable = lib.mkDefault true;
-      package = lib.mkDefault pkgs.unstable.nvtopPackages.full;
+      package = lib.mkDefault pkgs.unstable.nvtop;
     };
   };
 }
