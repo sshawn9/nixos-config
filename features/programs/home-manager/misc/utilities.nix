@@ -20,5 +20,6 @@
     };
 
     package.bc = lib.mkDefault true;
+    package.tdl = lib.mkDefault false;
   };
 }

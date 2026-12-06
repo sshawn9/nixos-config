@@ -23,6 +23,7 @@
       losslesscut = true;
       antigravity-ide = true;
       remmina = true;
+      tdl = true;
     };
   };
 }
