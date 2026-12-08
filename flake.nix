@@ -95,7 +95,7 @@
     # compatibility; retain upstream userborn and source-only flake-compat pins.
     system-manager = {
       url = "github:numtide/system-manager";
-      inputs.nixpkgs.follows = "nixpkgs-2611";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     # Upstream inputs:
