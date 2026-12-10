@@ -154,6 +154,12 @@ in
           ''
           + justCompletions
         ))
+        (lib.mkOrder 1600 ''
+          # Use nightly only for completion; normal cargo keeps its selected toolchain.
+          if (( $+commands[rustup] )) && rustup which --toolchain nightly cargo >/dev/null 2>&1; then
+            source <(CARGO_COMPLETE=zsh rustup run nightly cargo)
+          fi
+        '')
       ];
     };
   };
