@@ -28,5 +28,9 @@
     qbittorrent.enable = true;
     sops.enable = true;
     system-tuning.enable = true;
+    zeroclaw = {
+      enable = true;
+      codexAuth.enable = true;
+    };
   };
 }
