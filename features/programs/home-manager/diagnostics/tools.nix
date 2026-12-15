@@ -37,6 +37,7 @@ in
     };
 
     package = {
+      lnav = lib.mkDefault false;
       lsof = lib.mkDefault true;
       gdu = lib.mkDefault true;
       duf = lib.mkDefault true;

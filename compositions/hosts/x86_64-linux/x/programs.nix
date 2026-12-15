@@ -14,6 +14,7 @@
     };
 
     package = {
+      lnav = true;
       obsidian = true;
       github-desktop = true;
       google-chrome = true;
