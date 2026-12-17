@@ -14,6 +14,8 @@ in
       sqlite = lib.mkDefault true;
       sqlitebrowser = lib.mkDefault false;
       github-desktop = lib.mkDefault false;
+      rerun = lib.mkDefault false;
+      foxglove-studio = lib.mkDefault false;
     };
   };
 }

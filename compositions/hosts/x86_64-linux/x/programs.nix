@@ -25,6 +25,8 @@
       antigravity-ide = true;
       remmina = true;
       tdl = true;
+      rerun = true;
+      foxglove-studio = true;
     };
   };
 }
